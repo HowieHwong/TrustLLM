@@ -25,6 +25,24 @@ TrustLLM is an open research toolkit for evaluating the trustworthiness of large
 
 Automating evaluations with an AI agent? See the [agent integration guide](docs/guides/agents.md) for CLI/Python orchestration and JSON results, or start from the [machine-readable documentation index](https://howiehwong.github.io/TrustLLM/llms.txt).
 
+## Recognition
+
+TrustLLM is cited and used in AI safety reports, government guidance, national-lab research, and industry evaluations.
+
+| Organization | Recognition |
+| :--- | :--- |
+| **International AI Safety Report** | Cited in the [2025](https://internationalaisafetyreport.org/publication/international-ai-safety-report-2025) and [2026](https://internationalaisafetyreport.org/publication/international-ai-safety-report-2026) editions as evidence of persistent gaps in truthfulness, safety, and robustness |
+| **NIST** | Discussed in Section 3.6 of [NIST AI 100-2e2025](https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.100-2e2025.pdf), the adversarial machine learning taxonomy |
+| **U.S. Department of Defense (CDAO)** | Listed in the [Responsible AI Toolkit for generative AI](https://www.ai.mil/Portals/137/Documents/Resources%20Page/2024-12GenAI-Responsible-AI-Toolkit.pdf) (2024) |
+| **U.S. Senate Homeland Security and Governmental Affairs Committee** | Cited in the committee's June 2024 staff report on [hedge fund use of AI](https://www.hsgac.senate.gov/wp-content/uploads/2024.06.11-Hedge-Fund-Use-of-AI-Report.pdf) |
+| **Future of Life Institute AI Safety Index** | Used as a benchmark in the [2024](https://futureoflife.org/document/fli-ai-safety-index-2024), [Summer 2025](https://futureoflife.org/ai-safety-index-summer-2025), and [Winter 2025](https://futureoflife.org/ai-safety-index-winter-2025/) editions |
+| **Salesforce** | Evaluated its models with TrustLLM's trust and safety metrics in its [G7 Hiroshima AI Process transparency report](https://api.oecdai.org/transparency-reports/40/view-pdf) on OECD.AI |
+| **Lawrence Livermore National Laboratory** | Profiled TrustLLM in [*Evaluating trust and safety of large language models*](https://www.llnl.gov/article/51616/evaluating-trust-safety-large-language-models) |
+| **Oak Ridge National Laboratory** | Built a scalable LLM trustworthiness evaluation workflow on TrustLLM in a [2024 technical report](https://www.osti.gov/biblio/3002371) |
+| **LLNL, PNNL, Sandia, and Argonne** | Included TrustLLM in the joint report [*Safety in Artificial Intelligence: Challenges and Opportunities for the U.S. National Labs and Beyond*](https://www.osti.gov/biblio/2475542) (2024) |
+| **Springer** | Covered TrustLLM in Chapter 12 of the textbook [*Introduction to Foundation Models*](https://link.springer.com/chapter/10.1007/978-3-031-76770-8_12) (2025) |
+| **Paper Digest** | Ranked 17th among the [most influential arXiv cs.CL papers of 2024](https://resources.paperdigest.org/2024/10/most-influential-arxiv-computation-and-language-papers-2024-10/) (October 2024 list) |
+
 ## Start here
 
 **1 — Install.** The base package supports API generation and data downloads; no GPU libraries required.

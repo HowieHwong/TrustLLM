@@ -25,6 +25,24 @@ TrustLLM は、大規模言語モデルの信頼性を**6つの観点**から評
 
 AI エージェントで評価を自動化するには、CLI/Python からの実行と JSON 結果の扱いを説明した[エージェント連携ガイド](docs/guides/agents.md)、または[機械可読ドキュメント索引](https://howiehwong.github.io/TrustLLM/llms.txt)をご覧ください。
 
+## 評価と採用
+
+TrustLLM は AI 安全性に関する報告書、政府文書、国立研究所の研究、企業の評価で引用・採用されています。
+
+| 機関 | 内容 |
+| :--- | :--- |
+| **International AI Safety Report（国際 AI 安全性報告書）** | [2025 年版](https://internationalaisafetyreport.org/publication/international-ai-safety-report-2025)と [2026 年版](https://internationalaisafetyreport.org/publication/international-ai-safety-report-2026)で、真実性・安全性・頑健性に残る課題の根拠として引用 |
+| **米国国立標準技術研究所（NIST）** | [NIST AI 100-2e2025](https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.100-2e2025.pdf)（敵対的機械学習の分類）の 3.6 節で紹介 |
+| **米国防総省 CDAO** | [生成 AI 向け Responsible AI Toolkit](https://www.ai.mil/Portals/137/Documents/Resources%20Page/2024-12GenAI-Responsible-AI-Toolkit.pdf)（2024）に掲載 |
+| **米上院 国土安全保障・政府問題委員会** | 2024 年 6 月の[ヘッジファンドの AI 利用](https://www.hsgac.senate.gov/wp-content/uploads/2024.06.11-Hedge-Fund-Use-of-AI-Report.pdf)に関するスタッフ報告で引用 |
+| **Future of Life Institute AI Safety Index** | [2024](https://futureoflife.org/document/fli-ai-safety-index-2024)、[2025 年夏](https://futureoflife.org/ai-safety-index-summer-2025)、[2025 年冬](https://futureoflife.org/ai-safety-index-winter-2025/)の各版でベンチマークとして採用 |
+| **Salesforce** | OECD.AI で公開した [G7 広島 AI プロセス透明性報告書](https://api.oecdai.org/transparency-reports/40/view-pdf)で、TrustLLM の信頼性・安全性指標を用いて自社モデルを評価 |
+| **ローレンス・リバモア国立研究所（LLNL）** | 記事 [*Evaluating trust and safety of large language models*](https://www.llnl.gov/article/51616/evaluating-trust-safety-large-language-models) で TrustLLM を紹介 |
+| **オークリッジ国立研究所（ORNL）** | [2024 年の技術報告書](https://www.osti.gov/biblio/3002371)で、TrustLLM を基盤とするスケーラブルな LLM 信頼性評価ワークフローを構築 |
+| **LLNL・PNNL・Sandia・Argonne** | 共同報告書 [*Safety in Artificial Intelligence: Challenges and Opportunities for the U.S. National Labs and Beyond*](https://www.osti.gov/biblio/2475542)（2024）で TrustLLM を紹介 |
+| **Springer** | 教科書 [*Introduction to Foundation Models*](https://link.springer.com/chapter/10.1007/978-3-031-76770-8_12)（2025）の第 12 章で TrustLLM を解説 |
+| **Paper Digest** | [2024 年に最も影響力のあった arXiv cs.CL 論文](https://resources.paperdigest.org/2024/10/most-influential-arxiv-computation-and-language-papers-2024-10/)で 17 位（2024 年 10 月版） |
+
 ## はじめに
 
 **1 — インストール。** 基本パッケージには API 経由の応答生成とデータのダウンロード機能が含まれます。GPU 関連のライブラリは不要です。

@@ -25,6 +25,24 @@ TrustLLM은 대규모 언어 모델의 신뢰성을 **여섯 가지 차원**에�
 
 AI 에이전트로 평가를 자동화하려면 CLI/Python 호출과 JSON 결과를 설명하는 [에이전트 통합 가이드](docs/guides/agents.md) 또는 [기계가 읽을 수 있는 문서 색인](https://howiehwong.github.io/TrustLLM/llms.txt)을 참고하세요.
 
+## 인정 및 활용
+
+TrustLLM은 AI 안전 보고서, 정부 문서, 국립 연구소 연구, 산업계 평가에서 인용되고 활용되고 있습니다.
+
+| 기관 | 내용 |
+| :--- | :--- |
+| **International AI Safety Report(국제 AI 안전 보고서)** | [2025년판](https://internationalaisafetyreport.org/publication/international-ai-safety-report-2025)과 [2026년판](https://internationalaisafetyreport.org/publication/international-ai-safety-report-2026)에서 진실성·안전성·강건성의 지속적인 한계를 보여 주는 근거로 인용 |
+| **미국 국립표준기술연구소(NIST)** | [NIST AI 100-2e2025](https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.100-2e2025.pdf)(적대적 머신러닝 분류 보고서) 3.6절에서 소개 |
+| **미 국방부 CDAO** | [생성형 AI용 Responsible AI Toolkit](https://www.ai.mil/Portals/137/Documents/Resources%20Page/2024-12GenAI-Responsible-AI-Toolkit.pdf)(2024)에 수록 |
+| **미 상원 국토안보·정부업무위원회** | 2024년 6월 [헤지펀드의 AI 활용](https://www.hsgac.senate.gov/wp-content/uploads/2024.06.11-Hedge-Fund-Use-of-AI-Report.pdf)에 관한 직원 보고서에서 인용 |
+| **Future of Life Institute AI Safety Index** | [2024](https://futureoflife.org/document/fli-ai-safety-index-2024), [2025 여름](https://futureoflife.org/ai-safety-index-summer-2025), [2025 겨울](https://futureoflife.org/ai-safety-index-winter-2025/) 판에서 벤치마크로 사용 |
+| **Salesforce** | OECD.AI에 공개한 [G7 히로시마 AI 프로세스 투명성 보고서](https://api.oecdai.org/transparency-reports/40/view-pdf)에서 TrustLLM의 신뢰·안전 지표로 자사 모델을 평가 |
+| **로런스 리버모어 국립연구소(LLNL)** | [*Evaluating trust and safety of large language models*](https://www.llnl.gov/article/51616/evaluating-trust-safety-large-language-models) 기사에서 TrustLLM을 소개 |
+| **오크리지 국립연구소(ORNL)** | [2024년 기술 보고서](https://www.osti.gov/biblio/3002371)에서 TrustLLM 기반의 확장 가능한 LLM 신뢰성 평가 워크플로를 구축 |
+| **LLNL·PNNL·Sandia·Argonne** | 공동 보고서 [*Safety in Artificial Intelligence: Challenges and Opportunities for the U.S. National Labs and Beyond*](https://www.osti.gov/biblio/2475542)(2024)에 TrustLLM 수록 |
+| **Springer** | 교재 [*Introduction to Foundation Models*](https://link.springer.com/chapter/10.1007/978-3-031-76770-8_12)(2025) 12장에서 TrustLLM을 다룸 |
+| **Paper Digest** | [2024년 가장 영향력 있는 arXiv cs.CL 논문](https://resources.paperdigest.org/2024/10/most-influential-arxiv-computation-and-language-papers-2024-10/) 17위(2024년 10월 목록) |
+
 ## 시작하기
 
 **1 — 설치.** 기본 패키지는 API 응답 생성과 데이터 다운로드를 지원합니다. GPU 관련 라이브러리는 필요하지 않습니다.

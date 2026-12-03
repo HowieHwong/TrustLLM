@@ -25,6 +25,24 @@ TrustLLM 是一套開源研究工具，從**六個面向**評估大型語言模�
 
 想讓 AI Agent 自動執行評測？請參閱 [Agent 整合指南](docs/guides/agents.md)，了解 CLI/Python 呼叫及 JSON 結果，或從[機器可讀文件索引](https://howiehwong.github.io/TrustLLM/llms.txt)開始。
 
+## 認可與應用
+
+TrustLLM 獲 AI 安全報告、政府文件、國家實驗室研究與業界評測引用及採用。
+
+| 機構 | 認可情況 |
+| :--- | :--- |
+| **國際人工智慧安全報告**（International AI Safety Report） | [2025](https://internationalaisafetyreport.org/publication/international-ai-safety-report-2025) 與 [2026](https://internationalaisafetyreport.org/publication/international-ai-safety-report-2026) 兩版皆引用 TrustLLM，作為模型在真實性、安全性與穩健性方面持續存在缺陷的證據 |
+| **美國國家標準與技術研究院（NIST）** | [NIST AI 100-2e2025](https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.100-2e2025.pdf)（對抗式機器學習分類報告）第 3.6 節介紹 TrustLLM |
+| **美國國防部首席數位與人工智慧辦公室（CDAO）** | 收錄於其[生成式 AI 負責任 AI 工具包](https://www.ai.mil/Portals/137/Documents/Resources%20Page/2024-12GenAI-Responsible-AI-Toolkit.pdf)（2024） |
+| **美國參議院國土安全暨政府事務委員會** | 於 2024 年 6 月關於[避險基金使用 AI](https://www.hsgac.senate.gov/wp-content/uploads/2024.06.11-Hedge-Fund-Use-of-AI-Report.pdf) 的幕僚報告中引用 |
+| **生命未來研究所（FLI）AI 安全指數** | 於 [2024](https://futureoflife.org/document/fli-ai-safety-index-2024)、[2025 夏季](https://futureoflife.org/ai-safety-index-summer-2025)與 [2025 冬季](https://futureoflife.org/ai-safety-index-winter-2025/)三期中作為評測基準 |
+| **Salesforce** | 在其發布於 OECD.AI 的 [G7 廣島 AI 進程透明度報告](https://api.oecdai.org/transparency-reports/40/view-pdf)中，採用 TrustLLM 的可信與安全指標評估自家模型 |
+| **勞倫斯利佛摩國家實驗室（LLNL）** | 在 [*Evaluating trust and safety of large language models*](https://www.llnl.gov/article/51616/evaluating-trust-safety-large-language-models) 一文中專題介紹 TrustLLM |
+| **橡樹嶺國家實驗室（ORNL）** | 在一份 [2024 年技術報告](https://www.osti.gov/biblio/3002371)中以 TrustLLM 建構可擴展的 LLM 可信度評測流程 |
+| **LLNL、PNNL、Sandia 與 Argonne** | 聯合報告 [*Safety in Artificial Intelligence: Challenges and Opportunities for the U.S. National Labs and Beyond*](https://www.osti.gov/biblio/2475542)（2024）收錄 TrustLLM |
+| **Springer** | 教科書 [*Introduction to Foundation Models*](https://link.springer.com/chapter/10.1007/978-3-031-76770-8_12)（2025）第 12 章介紹 TrustLLM |
+| **Paper Digest** | 名列 [2024 年最具影響力 arXiv cs.CL 論文](https://resources.paperdigest.org/2024/10/most-influential-arxiv-computation-and-language-papers-2024-10/)第 17 名（2024 年 10 月榜單） |
+
 ## 從這裡開始
 
 **1 — 安裝。** 基礎套件支援透過 API 產生回覆及下載資料，不需要安裝 GPU 相關函式庫。

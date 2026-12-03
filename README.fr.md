@@ -25,6 +25,24 @@ TrustLLM est une boîte à outils de recherche open source qui évalue la fiabil
 
 Pour automatiser les évaluations avec un agent IA, consultez le [guide d’intégration](docs/guides/agents.md) pour la CLI, Python et les résultats JSON, ou commencez par l’[index de documentation pour les agents](https://howiehwong.github.io/TrustLLM/llms.txt).
 
+## Reconnaissance
+
+TrustLLM est cité et utilisé dans des rapports sur la sûreté de l’IA, des documents gouvernementaux, des travaux de laboratoires nationaux et des évaluations industrielles.
+
+| Organisation | Reconnaissance |
+| :--- | :--- |
+| **International AI Safety Report** | Cité dans les éditions [2025](https://internationalaisafetyreport.org/publication/international-ai-safety-report-2025) et [2026](https://internationalaisafetyreport.org/publication/international-ai-safety-report-2026) comme preuve de lacunes persistantes en matière de véracité, de sécurité et de robustesse |
+| **NIST** | Présenté à la section 3.6 de [NIST AI 100-2e2025](https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.100-2e2025.pdf), la taxonomie de l’apprentissage automatique adverse |
+| **Département de la Défense des États-Unis (CDAO)** | Référencé dans le [Responsible AI Toolkit pour l’IA générative](https://www.ai.mil/Portals/137/Documents/Resources%20Page/2024-12GenAI-Responsible-AI-Toolkit.pdf) (2024) |
+| **Commission de la sécurité intérieure et des affaires gouvernementales du Sénat des États-Unis** | Cité dans son rapport de juin 2024 sur l’[utilisation de l’IA par les fonds spéculatifs](https://www.hsgac.senate.gov/wp-content/uploads/2024.06.11-Hedge-Fund-Use-of-AI-Report.pdf) |
+| **Future of Life Institute AI Safety Index** | Utilisé comme benchmark dans les éditions [2024](https://futureoflife.org/document/fli-ai-safety-index-2024), [été 2025](https://futureoflife.org/ai-safety-index-summer-2025) et [hiver 2025](https://futureoflife.org/ai-safety-index-winter-2025/) |
+| **Salesforce** | A évalué ses modèles avec les métriques de confiance et de sécurité de TrustLLM dans son [rapport de transparence du processus d’Hiroshima du G7 sur l’IA](https://api.oecdai.org/transparency-reports/40/view-pdf), publié sur OECD.AI |
+| **Lawrence Livermore National Laboratory** | A présenté TrustLLM dans [*Evaluating trust and safety of large language models*](https://www.llnl.gov/article/51616/evaluating-trust-safety-large-language-models) |
+| **Oak Ridge National Laboratory** | A construit sur TrustLLM une chaîne évolutive d’évaluation de la fiabilité des LLM dans un [rapport technique de 2024](https://www.osti.gov/biblio/3002371) |
+| **LLNL, PNNL, Sandia et Argonne** | Ont inclus TrustLLM dans le rapport conjoint [*Safety in Artificial Intelligence: Challenges and Opportunities for the U.S. National Labs and Beyond*](https://www.osti.gov/biblio/2475542) (2024) |
+| **Springer** | Présente TrustLLM au chapitre 12 du manuel [*Introduction to Foundation Models*](https://link.springer.com/chapter/10.1007/978-3-031-76770-8_12) (2025) |
+| **Paper Digest** | 17e parmi les [articles arXiv cs.CL les plus influents de 2024](https://resources.paperdigest.org/2024/10/most-influential-arxiv-computation-and-language-papers-2024-10/) (liste d’octobre 2024) |
+
 ## Pour commencer
 
 **1 — Installer.** Le paquet de base permet de générer des réponses via une API et de télécharger les données, sans bibliothèque GPU.
